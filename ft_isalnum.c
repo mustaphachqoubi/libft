@@ -6,9 +6,11 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/13 17:29:42 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/13 17:32:25 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/10/14 09:47:57 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
+
+#include "libft.h"
 
 int	ft_isalnum(int c)
 {
