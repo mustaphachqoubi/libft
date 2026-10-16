@@ -6,7 +6,7 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/15 12:50:22 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/15 18:03:58 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/10/16 10:59:17 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 #include "libft.h"
@@ -41,7 +41,7 @@ int	main(void)
 		i++;
 	}
 	i = 0;
-	ft_memset(str, 170, 10);
+	ft_memset(str, 30, 1);
 	while (i < 4)
 	{
 		printf("after: %d\n", str[i]);
