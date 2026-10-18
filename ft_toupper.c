@@ -6,11 +6,13 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 11:01:54 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/18 11:19:42 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/10/18 13:33:40 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_toupper(int c)
 {
-	return (c & ~32);
+	if (c >= 'a' && c <= 'z')
+		return (c - 32);
+	return (c);
 }

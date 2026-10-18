@@ -6,11 +6,13 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 10:41:13 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/18 10:59:03 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/10/18 13:31:30 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 int	ft_tolower(int c)
 {
-	return (c | 32);
+	if (c >= 'A' && c <= 'Z')
+		return (c + 32);
+	return (c);
 }
