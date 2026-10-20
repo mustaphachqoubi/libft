@@ -6,7 +6,7 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 07:36:08 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/20 07:55:05 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/10/20 08:57:00 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -24,8 +24,8 @@ int	ft_memcmp(const void *s1, const void *s2, size_t n)
 	if (n == 0)
 		return (0);
 	while (i < n && p1[i] == p2[i])
-	{
 		i++;
-	}
+	if (i == n)
+		return (0);
 	return (p1[i] - p2[i]);
 }
