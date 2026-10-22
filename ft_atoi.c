@@ -6,7 +6,7 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 09:03:09 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/20 13:08:43 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/10/22 09:18:12 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,12 +32,6 @@ int	ft_atoi(const char *str)
 	while (str[i] >= '0' && str[i] <= '9')
 	{
 		res = res * 10 + (str[i] - '0');
-		if (res > 2147483647)
-		{
-			if (sign == 1)
-				return (2147483647);
-			return (-2147483648);
-		}
 		i++;
 	}
 	return (res * sign);
