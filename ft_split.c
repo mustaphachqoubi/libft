@@ -6,12 +6,11 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/26 09:06:20 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/26 09:09:35 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/11/01 11:01:25 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
-#include <stdlib.h>
 
 static size_t	count_words(const char *s, char c)
 {
