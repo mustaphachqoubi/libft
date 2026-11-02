@@ -14,6 +14,7 @@ SRCS_LIBCF = ft_isalpha.c ft_isdigit.c ft_isalnum.c ft_isascii.c ft_isprint.c \
 SRC = $(SRCS_LIBCF)
 OBJS = $(SRC:.c=.o)
 
+
 all: $(NAME)
 
 %.o: %.c
@@ -33,5 +34,3 @@ fclean: clean
 re: fclean all
 
 .PHONY: all clean fclean re
-
-
