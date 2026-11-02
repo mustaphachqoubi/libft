@@ -6,28 +6,36 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/20 07:55:57 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/20 09:00:38 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/11/02 12:55:11 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
+static char	ft_find(const char *big, const char *little, size_t len)
+{
+	size_t	i;
+
+	i = 0;
+	while (little[i])
+	{
+		if (i >= len || big[i] != little[i])
+			return (0);
+		i++;
+	}
+	return (1);
+}
+
 char	*ft_strnstr(const char *big, const char *little, size_t len)
 {
-	size_t		i;
-	const char	*b = big;
-	const char	*l = little;
-	size_t		little_len;
-
-	little_len = ft_strlen(little);
-	i = 0;
-	if (l[i] == '\0')
-		return ((char *)b);
-	while (i < len && little_len <= len - i)
+	if (little[0] == '\0')
+		return ((char *)big);
+	while (len && *big)
 	{
-		if (ft_memcmp(big + i, little, little_len) == 0)
-			return ((char *)(big + i));
-		i++;
+		if (little[0] == *big && ft_find(big, little, len))
+			return ((char *)(big));
+		big++;
+		len--;
 	}
 	return (NULL);
 }

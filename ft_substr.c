@@ -6,7 +6,7 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/22 20:03:40 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/22 21:21:34 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/11/02 13:05:26 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -17,9 +17,9 @@ char	*ft_substr(char const *s, unsigned int start, size_t len)
 	size_t	sub_len;
 	char	*p;
 
-	sub_len = ft_strlen(&s[start]);
 	if (!s)
 		return (NULL);
+	sub_len = ft_strlen(&s[start]);
 	if (start >= ft_strlen(s))
 		return (ft_calloc(1, 1));
 	if (sub_len > len)
