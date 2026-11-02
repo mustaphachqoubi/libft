@@ -6,13 +6,13 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/24 18:07:37 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/25 11:00:54 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/11/02 13:39:01 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #include "libft.h"
 
-void	rev(int i, char *p)
+static void	rev(int i, char *p)
 {
 	int		start;
 	int		end;
@@ -36,6 +36,7 @@ static int	len(long nb)
 
 	if (nb == 0)
 		return (1);
+	len = 0;
 	while (nb != 0)
 	{
 		len++;

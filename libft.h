@@ -6,19 +6,20 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/14 09:59:40 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/11/01 11:05:17 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/11/02 14:18:17 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
 #ifndef LIBFT_H
 # define LIBFT_H
-# include <stdint.h> /* SIZE_MAX: ft_calloc */
-# include <stdlib.h> /* size_t, malloc, free: ft_calloc, ft_itoa, ft_split,
-	ft_strjoin, */
-/* ft_strmapi, ft_strtrim, ft_substr, ft_lstnew, ft_lstdelone,     */
-/* ft_lstmap (free)                                                */
-# include <unistd.h> /* write: ft_putchar_fd, ft_putstr_fd, ft_putendl_fd,
-	ft_putnbr_fd */
+/* SIZE_MAX: ft_calloc */
+# include <stdint.h>
+/* size_t, malloc, free: ft_calloc, ft_itoa, ft_split, ft_strjoin, */
+/* ft_strmapi, ft_strtrim, ft_substr, ft_lstnew, ft_lstdelone,
+	ft_lstmap (free) */
+# include <stdlib.h>
+/* write: ft_putchar_fd, ft_putstr_fd, ft_putendl_fd, ft_putnbr_fd */
+# include <unistd.h>
 
 typedef struct s_list
 {
