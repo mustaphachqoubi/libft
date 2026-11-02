@@ -6,7 +6,7 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/18 16:08:44 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/10/18 17:39:29 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/11/02 15:10:04 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -21,7 +21,7 @@ void	*ft_memmove(void *dest, const void *src, size_t n)
 	i = 0;
 	d = dest;
 	s = src;
-	if (s == d || n == 0)
+	if (n == 0)
 		return (dest);
 	if (d < s)
 	{
