@@ -6,7 +6,7 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/29 11:14:42 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/11/02 19:56:14 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/11/06 16:48:29 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -25,12 +25,11 @@ t_list	*ft_lstmap(t_list *lst, void *(*f)(void *), void (*del)(void *))
 	{
 		new_content = f(lst->content);
 		node = ft_lstnew(new_content);
-		if (new_content == NULL || node == NULL)
+		if (node == NULL)
 		{
 			if (new_content != NULL)
 				del(new_content);
 			ft_lstclear(&new, del);
-			free(node);
 			return (NULL);
 		}
 		ft_lstadd_back(&new, node);
