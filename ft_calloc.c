@@ -6,7 +6,7 @@
 /*   By: muchqoub <muchqoub@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/10/21 08:09:00 by muchqoub          #+#    #+#             */
-/*   Updated: 2026/11/01 11:00:59 by muchqoub         ###   ########.fr       */
+/*   Updated: 2026/11/06 18:01:04 by muchqoub         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -16,7 +16,7 @@ void	*ft_calloc(size_t nmemb, size_t size)
 {
 	void	*p;
 
-	if (nmemb != 0 && size > SIZE_MAX / nmemb)
+	if (nmemb != 0 && size > (size_t)-1 / nmemb)
 		return (NULL);
 	p = malloc(nmemb * size);
 	if (p == NULL)
